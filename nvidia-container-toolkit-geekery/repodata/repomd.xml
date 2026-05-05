@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<repomd xmlns="http://linux.duke.edu/metadata/repo" xmlns:rpm="http://linux.duke.edu/metadata/rpm">
+  <revision>1.0</revision>
+  <data type="primary">
+    <checksum type="sha512">7f096f99033bed1bdd0ffdd177c23b71f78f5f9158e5d72037b82e52e6ad40d4e84da6efd7379efbc6960ceaccbe314e6111c90ef525e30e3b24155a2607adcf</checksum>
+    <open-checksum type="sha512">47e6d4940420c22798524d51e8fc1543b0a46f592f506afe298bb021d20e0396cfdab202d287d9116cddcfec7609bfbcf2d1a705b07ba73e15e760f69bcc7df6</open-checksum>
+    <location href="repodata/7f096f99033bed1bdd0ffdd177c23b71f78f5f9158e5d72037b82e52e6ad40d4e84da6efd7379efbc6960ceaccbe314e6111c90ef525e30e3b24155a2607adcf-primary.xml.gz"/>
+    <timestamp>1773159534</timestamp>
+    <size>30385</size>
+    <open-size>425879</open-size>
+  </data>
+  <data type="filelists">
+    <checksum type="sha512">eaee5f82cb96a7bbdd33311af0ec4f72fdd18ed95127b54b5afaee3c04a4a49270cc5b6a253640c13e98f7ab9d93459b00727d672e98e9a1a155f643e62661f9</checksum>
+    <open-checksum type="sha512">7db6f234aa20e90870abeee01f3bbf22b254a7a1d70286861e559c1e338a046987ee3d6a6753c5f8bd9438568adf598effb795f6c2960587ce5a418340942ccd</open-checksum>
+    <location href="repodata/eaee5f82cb96a7bbdd33311af0ec4f72fdd18ed95127b54b5afaee3c04a4a49270cc5b6a253640c13e98f7ab9d93459b00727d672e98e9a1a155f643e62661f9-filelists.xml.gz"/>
+    <timestamp>1773159534</timestamp>
+    <size>19879</size>
+    <open-size>129007</open-size>
+  </data>
+  <data type="other">
+    <checksum type="sha512">02012c01678bd037d19a39f754e0452335c547e7cf57119712115f9a8fd79fe08f97b9fe219600cbab62a2fb18d4efa5f2c51fb63012389c88c9a8b9609f5566</checksum>
+    <open-checksum type="sha512">d92c8f808e596db7fc0d8d1186d26bc1842cba7eff94363e752fce07a8d71fe280ce83f56fc402f83a013653411e4d8d1db7eb2863a78f21f59ad4f436b9fef4</open-checksum>
+    <location href="repodata/02012c01678bd037d19a39f754e0452335c547e7cf57119712115f9a8fd79fe08f97b9fe219600cbab62a2fb18d4efa5f2c51fb63012389c88c9a8b9609f5566-other.xml.gz"/>
+    <timestamp>1773159534</timestamp>
+    <size>18927</size>
+    <open-size>97545</open-size>
+  </data>
+</repomd>
