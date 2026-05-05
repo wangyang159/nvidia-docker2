@@ -12,9 +12,9 @@
 
 nvidia-container-toolkit.repo 是国内(CN)可访问到的，让容器访问 GPU 的二代显卡驱动yum仓库
 
-nvidia-container-toolkit-geekery下是截止2026年5月 nvidia-container-toolkit.repo 仓库中可下载到的包所有，做一个备份
+nvidia-container-toolkit-geekery下是截止2026年5月 nvidia-container-toolkit.repo 仓库中可下载到的所有包，做一个备份
 
-如果 nvidia-container-toolkit.repo  不再可用，则可以用来做 yum 本地源安装
+如果未来 nvidia-container-toolkit.repo  不再可用，则可以用来做 yum 本地源安装
 
 <hr>
 
