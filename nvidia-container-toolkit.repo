@@ -1,0 +1,5 @@
+[nvidia-container-toolkit-geekery]
+name=NVIDIA Container Toolkit (Geekery Mirror)
+baseurl=https://nvidia-docker.geekery.cn/libnvidia-container/stable/rpm/$basearch
+enabled=1
+gpgcheck=0
